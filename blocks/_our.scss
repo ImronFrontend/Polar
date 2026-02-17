@@ -1,0 +1,57 @@
+.our{
+    position: absolute;
+    width: 100%;
+    height: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    background-color: rgb(255, 255, 255);
+    margin-top: 2100px;
+
+    &-p1{
+        position: absolute;
+        margin-top:100px;
+        font-family: 'fredoka';
+        font-size: 30px;
+    }
+
+    &-ul{
+        display: flex;
+        margin-top: 170px;
+        gap: 30px;
+    }
+
+    &-a{
+        list-style: none;
+        color: gray;
+        font-family: 'fredoka';
+        transition: all 0.3s linear;
+    }
+
+
+    
+    &-a:nth-child(1){
+    }
+
+    &-a:hover{
+        color: black;
+    }
+
+    &-p2{
+        position: absolute;
+        margin-top: 300px;
+        margin-left: 500px;
+        font-family: 'fredoka';
+        font-size: 30px;
+    }
+
+    &-p3{
+        position: absolute;
+        color: gray;
+        white-space-collapse: break-spaces;
+        margin-top: 350px;
+        margin-left: 780px;
+        font-family: 'fredoka';
+    }
+}
