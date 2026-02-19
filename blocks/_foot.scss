@@ -1,0 +1,108 @@
+.foot{
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 481px;
+    margin-top: 150px;
+    background-color: black;
+
+    &-logo{
+        margin-left: -1150px;
+        margin-top: -150px;
+    }
+
+    &-p1{
+        position: absolute;
+        color: gray;
+        font-family: 'fredoka';
+        white-space-collapse: break-spaces;
+        margin-left: -1050px;
+        margin-top: 100px;
+    }
+
+    &-icon{
+        position: absolute;
+        width: 150px;
+        margin-top: 230px;
+        margin-left: -1150px;
+    }
+
+    &-p2{
+        margin-left: -200px;
+        position: absolute;
+        color: white;
+        font-family: 'fredoka';
+        white-space-collapse: break-spaces;
+    }
+
+    &-p3{
+        position: absolute;
+    color: white;
+    font-family: 'fredoka';
+    white-space-collapse: break-spaces;
+    margin-left: 350px;
+    }
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+
+  .foot {
+    flex-direction: column;
+    height: auto;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .foot-logo {
+    position: static;
+    margin: 0 0 20px 0;
+  }
+
+  .foot-p1 {
+    position: static;
+    margin: 0 0 20px 0;
+  }
+
+  .foot-icon {
+    position: static;
+    margin: 0 0 30px 0;
+  }
+
+  .foot-p2 {
+    position: static;
+    margin: 20px 0;
+  }
+
+  .foot-p3 {
+    position: static;
+    margin: 20px 0;
+  }
+}
+
+
+@media (max-width: 600px) {
+
+  .foot {
+    padding: 40px 15px;
+  }
+
+  .foot-logo {
+    width: 120px;
+  }
+
+  .foot-icon {
+    width: 120px;
+  }
+
+  .foot-p1,
+  .foot-p2,
+  .foot-p3 {
+    font-size: 14px;
+  }
+}
